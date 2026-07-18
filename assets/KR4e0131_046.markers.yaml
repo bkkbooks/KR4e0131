@@ -1773,6 +1773,7 @@ markers:
   - {type: punctuation, offset: 5039, content: (, id: KR4e0131_krp_046-bkkpn1}
   - {type: variant, offset: 5039, length: 1, content: 幷, WYG: 并}
   - {type: substitution, offset: 5039, original: 幷, replacement: 並, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20385}}
+  - {type: voice, offset: 5039, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 5041, content: ), id: KR4e0131_krp_046-bkkpn2}
   - {type: 'kr:newline', offset: 5041, content: '
 
@@ -1937,6 +1938,7 @@ markers:
   - {type: variant, offset: 5525, length: 575, content: 平胡頌幷序胡元主中國九十餘年侵越我疆土瀆亂我彛倫改易我制度腥風汚俗民化于夷葢三代以來所無之大變也我太祖高皇帝受命自天起于南服提一旅之師平四方之亂迨兵至元都皇威烜赫遂讋元君而走之於是疆土以復彛倫以明制度以立海宇廓淸乾坤再造葢三代以來所無之大功也大宗高皇帝入繼大綂克篤前烈制禦旣嚴攘却尤逺列聖傳序端拱于上邊徼晏然至於今日武事再修深襲輒捷皇上慨然以古黷武爲戒將銷兵歸馬專事文敎期與臣民同享嘉靖之樂臣生逢其時承乏史氏宜有紀述以傳示天下後世因撰成平胡頌一篇然必述高皇帝者葢周之成王嘗成伐奄伐淮之功周公作詩不以爲誇而大明之什特舉武王肆伐大商之事爲言其義葢有在也臣敢竊取其義而爲之詞其詞曰皇天徧覆以莫不容惟其截然此華彼戎禹蹟茫茫戎何敢越越而猾夏天則有伐伐不自爲實託之君君奮其威應天順人赫赫太祖維湯維武天戈所揮孰敢予侮胡起朔漠瞰我中原長驅入之竊稱有元厥罪未悛興師往問城社寥寥虜則宵遁虜旣遁矣假息冰天駑馬悲鳴斡難之壖是曰平胡何有漢祖平城之厄以報千古皇成其旅縱彼勿追彼順天命敢拒王師是曰平胡湯武奚讓輯寧永淸以伐以放風俗百年淪胥于夷仗旄秉鉞汛之掃之兆民有主安其家室以及冠裳以及飮食罔不得所克長萬夫内修外攘是曰平胡徧師廵行肅淸沙漠馬牛其空匪示以弱大變克除大功克成是曰平胡遂開太平挫逆以威撫順以德接蹟來降數累千百歳時朝貢稽首闕庭孰繫其首而請長纓聖子神孫繩繩繼繼平胡之功垂𥙿萬世, WYG: ''}
   - {type: punctuation, offset: 5528, content: (, id: KR4e0131_krp_046-bkkpn3}
   - {type: substitution, offset: 5528, original: 幷, replacement: 並, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20385}}
+  - {type: voice, offset: 5528, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 5530, content: ), id: KR4e0131_krp_046-bkkpn4}
   - {type: 'kr:newline', offset: 5530, content: '
 
@@ -2748,4 +2750,4 @@ markers:
   - {type: variant, offset: 7867, length: 0, content: '', WYG: 家藏集巻四十六欽定四庫全書家藏集巻四十七明吳寛撰}
   - {type: page-break, offset: 7867, content: '', id: KR4e0131_WYG_047-1a, image: WYG1255/WYG1255-0424a.png}
   back: []
-hash: sha256:8fb04c2cd26aa46237cc1e1e9fb95633e6daa25edb61647a892845dfa786ab94
+hash: sha256:10e357ae5bd6533227ae43c1943852fa7977c1b44f36c9ae0cda66829c5eb6df

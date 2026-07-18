@@ -496,6 +496,7 @@ markers:
   - {type: line-break, offset: 1240, content: '', id: KR4e0131_SBCK_015-4a01}
   - {type: indent, offset: 1240, content: 　　　, id: KR4e0131_krp_015-bkkind22}
   - {type: punctuation, offset: 1249, content: (, id: KR4e0131_krp_015-bkkpn1}
+  - {type: voice, offset: 1249, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 1254, content: ), id: KR4e0131_krp_015-bkkpn2}
   - {type: 'kr:newline', offset: 1254, content: '
 
@@ -596,6 +597,7 @@ markers:
   - {type: line-break, offset: 1482, content: '', id: KR4e0131_SBCK_015-4b04}
   - {type: indent, offset: 1482, content: 　　　, id: KR4e0131_krp_015-bkkind26}
   - {type: punctuation, offset: 1487, content: (, id: KR4e0131_krp_015-bkkpn3}
+  - {type: voice, offset: 1487, length: 5, name: note, id: n2}
   - {type: punctuation, offset: 1492, content: ), id: KR4e0131_krp_015-bkkpn4}
   - {type: 'kr:newline', offset: 1492, content: '
 
@@ -618,6 +620,7 @@ markers:
   - {type: indent, offset: 1548, content: 　　　, id: KR4e0131_krp_015-bkkind27}
   - {type: page-break, offset: 1548, content: '', id: KR4e0131_WYG_015-7a, image: WYG1255/WYG1255-0110c.png}
   - {type: punctuation, offset: 1554, content: (, id: KR4e0131_krp_015-bkkpn5}
+  - {type: voice, offset: 1554, length: 20, name: note, id: n3}
   - {type: substitution, offset: 1555, original: 瓮, replacement: 甕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17993}}
   - {type: punctuation, offset: 1564, content: /, id: KR4e0131_krp_015-bkkpn6}
   - {type: variant, offset: 1570, length: 1, content: 眞, WYG: 真}
@@ -657,6 +660,7 @@ markers:
   - {type: indent, offset: 1632, content: 　　　, id: KR4e0131_krp_015-bkkind29}
   - {type: variant, offset: 1639, length: 1, content: 宮, WYG: 宫}
   - {type: punctuation, offset: 1644, content: (, id: KR4e0131_krp_015-bkkpn8}
+  - {type: voice, offset: 1644, length: 5, name: note, id: n4}
   - {type: punctuation, offset: 1649, content: ), id: KR4e0131_krp_015-bkkpn9}
   - {type: 'kr:newline', offset: 1649, content: '
 
@@ -683,6 +687,7 @@ markers:
   - {type: variant, offset: 1697, length: 1, content: 宮, WYG: 宫}
   - {type: variant, offset: 1699, length: 1, content: 德, WYG: 徳}
   - {type: punctuation, offset: 1702, content: (, id: KR4e0131_krp_015-bkkpn10}
+  - {type: voice, offset: 1702, length: 3, name: note, id: n5}
   - {type: punctuation, offset: 1705, content: ), id: KR4e0131_krp_015-bkkpn11}
   - {type: 'kr:newline', offset: 1705, content: '
 
@@ -1115,4 +1120,4 @@ markers:
   - {type: variant, offset: 2850, length: 0, content: '', WYG: 欽定四庫全書家藏集巻十六明吳寛撰}
   - {type: page-break, offset: 2850, content: '', id: KR4e0131_WYG_016-1a, image: WYG1255/WYG1255-0113a.png}
   back: []
-hash: sha256:10b5a878afb0b067c66079468973c7d7a982629000a0617b8ffe97e28b85954c
+hash: sha256:42ea72a3deb5595d901b06ea2de7f2a1e8de99fd188aee41fc925f910197f253

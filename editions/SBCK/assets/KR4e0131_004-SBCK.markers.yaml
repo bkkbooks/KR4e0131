@@ -109,6 +109,7 @@ markers:
       ', id: KR4e0131_SBCK_004-bkkkrnewl24}
   - {type: line-break, offset: 461, content: '', id: KR4e0131_SBCK_004-1b12}
   - {type: punctuation, offset: 471, content: (, id: KR4e0131_SBCK_004-bkkpn1}
+  - {type: voice, offset: 471, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 475, content: ), id: KR4e0131_SBCK_004-bkkpn2}
   - {type: 'kr:newline', offset: 475, content: '
 
@@ -166,6 +167,7 @@ markers:
   - {type: line-break, offset: 669, content: '', id: KR4e0131_SBCK_004-2a12}
   - {type: indent, offset: 669, content: 　　　, id: KR4e0131_SBCK_004-bkkind8}
   - {type: punctuation, offset: 676, content: (, id: KR4e0131_SBCK_004-bkkpn3}
+  - {type: voice, offset: 676, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 680, content: ), id: KR4e0131_SBCK_004-bkkpn4}
   - {type: 'kr:newline', offset: 680, content: '
 
@@ -350,6 +352,7 @@ markers:
   - {type: line-break, offset: 1445, content: '', id: KR4e0131_SBCK_004-4a04}
   - {type: indent, offset: 1445, content: 　　　, id: KR4e0131_SBCK_004-bkkind14}
   - {type: punctuation, offset: 1452, content: (, id: KR4e0131_SBCK_004-bkkpn5}
+  - {type: voice, offset: 1452, length: 10, name: note, id: n3}
   - {type: punctuation, offset: 1462, content: ), id: KR4e0131_SBCK_004-bkkpn6}
   - {type: 'kr:newline', offset: 1462, content: '
 
@@ -637,6 +640,7 @@ markers:
   - {type: line-break, offset: 2562, content: '', id: KR4e0131_SBCK_004-6b07}
   - {type: indent, offset: 2562, content: 　　　, id: KR4e0131_SBCK_004-bkkind27}
   - {type: punctuation, offset: 2576, content: (, id: KR4e0131_SBCK_004-bkkpn7}
+  - {type: voice, offset: 2576, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 2579, content: ), id: KR4e0131_SBCK_004-bkkpn8}
   - {type: 'kr:newline', offset: 2579, content: '
 
@@ -826,4 +830,4 @@ markers:
 
       ', id: KR4e0131_SBCK_004-bkkkrnewl194}
   back: []
-hash: sha256:3479f6b68bbf55cd1a2a72fbdf0fb3875f2644a052bf078387ea03f7a4024f19
+hash: sha256:7e0692d9912037d63fb4850e86a6d1ae8e51aa710b6dccb0c5e7ee510529bc13

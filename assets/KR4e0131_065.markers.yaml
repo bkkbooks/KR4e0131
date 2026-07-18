@@ -294,6 +294,7 @@ markers:
   - {type: indent, offset: 859, content: 　　　, id: KR4e0131_krp_065-bkkind5}
   - {type: variant, offset: 872, length: 1, content: 壽, WYG: 夀}
   - {type: punctuation, offset: 875, content: (, id: KR4e0131_krp_065-bkkpn1}
+  - {type: voice, offset: 875, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 877, content: ), id: KR4e0131_krp_065-bkkpn2}
   - {type: 'kr:newline', offset: 877, content: '
 
@@ -2298,4 +2299,4 @@ markers:
   - {type: variant, offset: 7296, length: 0, content: '', WYG: 欽定四庫全書家藏集巻六十六明呉寛撰墓誌銘九首}
   - {type: page-break, offset: 7296, content: '', id: KR4e0131_WYG_066-1a, image: WYG1255/WYG1255-0634a.png}
   back: []
-hash: sha256:30e460b3860d4b3a9e1e7b369827b9b340ae04bae81d2757dc27cd8fc867f866
+hash: sha256:1a85de5ec6bdccfbfeebcee8bafa3e4d9002a4e897473b57a62fe63da0c925e7

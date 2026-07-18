@@ -1139,6 +1139,7 @@ markers:
       ', id: KR4e0131_krp_059-bkkkrnewl162}
   - {type: line-break, offset: 3467, content: '', id: KR4e0131_SBCK_059-7a08}
   - {type: punctuation, offset: 3479, content: (, id: KR4e0131_krp_059-bkkpn1}
+  - {type: voice, offset: 3479, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 3480, content: /, id: KR4e0131_krp_059-bkkpn2}
   - {type: punctuation, offset: 3481, content: ), id: KR4e0131_krp_059-bkkpn3}
   - {type: variant, offset: 3484, length: 1, content: 爲, WYG: 為}
@@ -2319,4 +2320,4 @@ markers:
   - {type: variant, offset: 7174, length: 0, content: '', WYG: 欽定四庫全書家藏集巻六十明吳寛撰}
   - {type: page-break, offset: 7174, content: '', id: KR4e0131_WYG_060-1a, image: WYG1255/WYG1255-0562a.png}
   back: []
-hash: sha256:f2eba9c484c41e50d9a3fcd44ebc4a46cbc5614c1dca74232ab47ec8809d1646
+hash: sha256:bca39e89cbdd1d46e0e1ab9f6b78289496454a388b6447ac62c5262863ffe1cf

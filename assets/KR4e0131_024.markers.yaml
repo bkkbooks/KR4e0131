@@ -182,6 +182,7 @@ markers:
   - {type: line-break, offset: 389, content: '', id: KR4e0131_SBCK_024-2a02}
   - {type: punctuation, offset: 393, content: (, id: KR4e0131_krp_024-bkkpn1}
   - {type: variant, offset: 393, length: 1, content: 王, WYG: 玉}
+  - {type: voice, offset: 393, length: 13, name: note, id: n1}
   - {type: punctuation, offset: 400, content: /, id: KR4e0131_krp_024-bkkpn2}
   - {type: punctuation, offset: 406, content: ), id: KR4e0131_krp_024-bkkpn3}
   - {type: variant, offset: 410, length: 1, content: 眞, WYG: 真}
@@ -769,6 +770,7 @@ markers:
       ', id: KR4e0131_krp_024-bkkkrnewl123}
   - {type: line-break, offset: 1834, content: '', id: KR4e0131_SBCK_024-5b07}
   - {type: punctuation, offset: 1842, content: (, id: KR4e0131_krp_024-bkkpn4}
+  - {type: voice, offset: 1842, length: 11, name: note, id: n2}
   - {type: variant, offset: 1843, length: 1, content: 懷, WYG: 懐}
   - {type: variant, offset: 1844, length: 1, content: 亾, WYG: 亡}
   - {type: substitution, offset: 1844, original: 亾, replacement: 亡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16175}}
@@ -825,6 +827,7 @@ markers:
   - {type: line-break, offset: 1968, content: '', id: KR4e0131_SBCK_024-6a03}
   - {type: punctuation, offset: 1976, content: (, id: KR4e0131_krp_024-bkkpn6}
   - {type: variant, offset: 1976, length: 1, content: 吳, WYG: 吴}
+  - {type: voice, offset: 1976, length: 8, name: note, id: n3}
   - {type: punctuation, offset: 1984, content: ), id: KR4e0131_krp_024-bkkpn7}
   - {type: 'kr:newline', offset: 1984, content: '
 
@@ -886,6 +889,7 @@ markers:
   - {type: variant, offset: 2126, length: 1, content: 𥘉, SBCK: 􅀄}
   - {type: variant, offset: 2126, length: 1, content: 𥘉, WYG: 初}
   - {type: punctuation, offset: 2131, content: (, id: KR4e0131_krp_024-bkkpn8}
+  - {type: voice, offset: 2131, length: 12, name: note, id: n4}
   - {type: punctuation, offset: 2137, content: /, id: KR4e0131_krp_024-bkkpn9}
   - {type: punctuation, offset: 2143, content: ), id: KR4e0131_krp_024-bkkpn10}
   - {type: page-break, offset: 2149, content: '', id: KR4e0131_WYG_024-9b, image: WYG1255/WYG1255-0177d.png}
@@ -1590,6 +1594,7 @@ markers:
   - {type: variant, offset: 3738, length: 1, content: 邦, SBCK: 􅀖}
   - {type: punctuation, offset: 3744, content: (, id: KR4e0131_krp_024-bkkpn11}
   - {type: variant, offset: 3744, length: 5, content: 伯謙號起亭, WYG: ''}
+  - {type: voice, offset: 3744, length: 5, name: note, id: n5}
   - {type: punctuation, offset: 3749, content: ), id: KR4e0131_krp_024-bkkpn12}
   - {type: 'kr:newline', offset: 3749, content: '
 
@@ -1918,4 +1923,4 @@ markers:
   - {type: variant, offset: 4537, length: 0, content: '', WYG: 欽定四庫全書家藏集巻二十五明吳寛撰詩六十三首己}
   - {type: page-break, offset: 4537, content: '', id: KR4e0131_WYG_025-1a, image: WYG1255/WYG1255-0183a.png}
   back: []
-hash: sha256:bcfb9832baa730c3ab4ee726b6ffb9b759044972ed89b84593a5d10a15087ffa
+hash: sha256:be174f6db865b61f3df4b74ce808e14f7d2a720faf7e6abe7f75b5efa9dc230c

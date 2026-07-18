@@ -210,6 +210,7 @@ markers:
   - {type: indent, offset: 639, content: 　　　, id: KR4e0131_krp_066-bkkind4}
   - {type: substitution, offset: 644, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 646, content: (, id: KR4e0131_krp_066-bkkpn1}
+  - {type: voice, offset: 646, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 648, content: ), id: KR4e0131_krp_066-bkkpn2}
   - {type: 'kr:newline', offset: 648, content: '
 
@@ -1037,6 +1038,7 @@ markers:
   - {type: indent, offset: 3377, content: 　　　, id: KR4e0131_krp_066-bkkind13}
   - {type: substitution, offset: 3388, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 3390, content: (, id: KR4e0131_krp_066-bkkpn3}
+  - {type: voice, offset: 3390, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 3392, content: ), id: KR4e0131_krp_066-bkkpn4}
   - {type: 'kr:newline', offset: 3392, content: '
 
@@ -1321,6 +1323,7 @@ markers:
   - {type: line-break, offset: 4326, content: '', id: KR4e0131_SBCK_066-9a04}
   - {type: indent, offset: 4326, content: 　　　, id: KR4e0131_krp_066-bkkind15}
   - {type: punctuation, offset: 4335, content: (, id: KR4e0131_krp_066-bkkpn5}
+  - {type: voice, offset: 4335, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 4337, content: ), id: KR4e0131_krp_066-bkkpn6}
   - {type: 'kr:newline', offset: 4337, content: '
 
@@ -1754,6 +1757,7 @@ markers:
   - {type: variant, offset: 5772, length: 1, content: 吳, WYG: 呉}
   - {type: variant, offset: 5782, length: 1, content: 德, WYG: 徳}
   - {type: punctuation, offset: 5785, content: (, id: KR4e0131_krp_066-bkkpn7}
+  - {type: voice, offset: 5785, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 5786, content: /, id: KR4e0131_krp_066-bkkpn8}
   - {type: punctuation, offset: 5787, content: ), id: KR4e0131_krp_066-bkkpn9}
   - {type: variant, offset: 5789, length: 1, content: 爲, WYG: 為}
@@ -1783,4 +1787,4 @@ markers:
   - {type: variant, offset: 5850, length: 0, content: '', WYG: 欽定四庫全書家藏集巻六十七明吳寛撰墓誌銘一十一首亡}
   - {type: page-break, offset: 5850, content: '', id: KR4e0131_WYG_067-1a, image: WYG1255/WYG1255-0644a.png}
   back: []
-hash: sha256:bcc0db30f411ac36f68189068bfb4213457d4d6ac928b4e6259314264ceda545
+hash: sha256:e4e0dbe91a1bbb0f3092b6e66dc366bd5f7b2fbaf782bbbdeb9f2ba792d828aa

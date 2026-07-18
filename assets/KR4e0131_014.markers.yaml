@@ -19,6 +19,7 @@ markers:
   - {type: line-break, offset: 5, content: '', id: KR4e0131_SBCK_014-1a03}
   - {type: indent, offset: 5, content: 　　　, id: KR4e0131_krp_014-bkkind2}
   - {type: punctuation, offset: 15, content: (, id: KR4e0131_krp_014-bkkpn1}
+  - {type: voice, offset: 15, length: 7, name: note, id: n1}
   - {type: substitution, offset: 16, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20745}}
   - {type: punctuation, offset: 22, content: ), id: KR4e0131_krp_014-bkkpn2}
   - {type: 'kr:newline', offset: 22, content: '
@@ -508,6 +509,7 @@ markers:
   - {type: indent, offset: 1347, content: 　, id: KR4e0131_krp_014-bkkind14}
   - {type: punctuation, offset: 1349, content: (, id: KR4e0131_krp_014-bkkpn3}
   - {type: variant, offset: 1349, length: 10, content: 時禁朝報而遼東有警郷, WYG: 鄉}
+  - {type: voice, offset: 1349, length: 9, name: note, id: n2}
   - {type: punctuation, offset: 1354, content: /, id: KR4e0131_krp_014-bkkpn4}
   - {type: punctuation, offset: 1358, content: ), id: KR4e0131_krp_014-bkkpn5}
   - {type: 'kr:newline', offset: 1358, content: '
@@ -939,6 +941,7 @@ markers:
   - {type: line-break, offset: 2239, content: '', id: KR4e0131_SBCK_014-6b08}
   - {type: punctuation, offset: 2241, content: (, id: KR4e0131_krp_014-bkkpn6}
   - {type: variant, offset: 2241, length: 0, content: '', WYG: 謂}
+  - {type: voice, offset: 2241, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2243, content: ), id: KR4e0131_krp_014-bkkpn7}
   - {type: variant, offset: 2247, length: 1, content: 痾, WYG: 疴}
   - {type: 'kr:newline', offset: 2263, content: '
@@ -1060,6 +1063,7 @@ markers:
   - {type: line-break, offset: 2576, content: '', id: KR4e0131_SBCK_014-7b02}
   - {type: indent, offset: 2576, content: 　　　, id: KR4e0131_krp_014-bkkind39}
   - {type: punctuation, offset: 2588, content: (, id: KR4e0131_krp_014-bkkpn8}
+  - {type: voice, offset: 2588, length: 14, name: note, id: n4}
   - {type: variant, offset: 2592, length: 1, content: 廵, WYG: 巡}
   - {type: substitution, offset: 2592, original: 廵, replacement: 巡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16441}}
   - {type: punctuation, offset: 2595, content: /, id: KR4e0131_krp_014-bkkpn9}
@@ -1207,4 +1211,4 @@ markers:
   - {type: variant, offset: 2976, length: 0, content: '', WYG: 家藏集巻十四欽定四庫全書家藏集巻十五明吳寛撰}
   - {type: page-break, offset: 2976, content: '', id: KR4e0131_WYG_015-1a, image: WYG1255/WYG1255-0107c.png}
   back: []
-hash: sha256:459a495eafd860751a504e2af4ab3421c3fd391540f82dc88fead07e4b474e74
+hash: sha256:1fdf7f99a1b2e5e14f344f4bdf723a8637ee75a015315aed46822343904e192e

@@ -1040,6 +1040,7 @@ markers:
   - {type: substitution, offset: 2729, original: 儗, replacement: 擬, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16475}}
   - {type: variant, offset: 2730, length: 1, content: 淸, WYG: 清}
   - {type: punctuation, offset: 2732, content: (, id: KR4e0131_krp_018-bkkpn1}
+  - {type: voice, offset: 2732, length: 22, name: note, id: n1}
   - {type: punctuation, offset: 2743, content: /, id: KR4e0131_krp_018-bkkpn2}
   - {type: substitution, offset: 2751, original: 輓, replacement: 挽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17082}}
   - {type: punctuation, offset: 2754, content: ), id: KR4e0131_krp_018-bkkpn3}
@@ -1352,6 +1353,7 @@ markers:
   - {type: substitution, offset: 3614, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: variant, offset: 3620, length: 1, content: 巳, WYG: 已}
   - {type: punctuation, offset: 3624, content: (, id: KR4e0131_krp_018-bkkpn4}
+  - {type: voice, offset: 3624, length: 15, name: note, id: n2}
   - {type: punctuation, offset: 3630, content: /, id: KR4e0131_krp_018-bkkpn5}
   - {type: variant, offset: 3633, length: 1, content: 錄, WYG: 録}
   - {type: substitution, offset: 3633, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
@@ -1816,4 +1818,4 @@ markers:
   - {type: variant, offset: 4850, length: 0, content: '', WYG: 欽定四庫全書家藏集巻十九明吳寛撰}
   - {type: page-break, offset: 4850, content: '', id: KR4e0131_WYG_019-1a, image: WYG1255/WYG1255-0138a.png}
   back: []
-hash: sha256:df3b571ee422d20249ba344c713b53d69b8b71511d076fb85703dce10205e0ff
+hash: sha256:51ac2576902fcea36b8556e88e05c876b6fb327e92c517918aed20ba1ec1cf11

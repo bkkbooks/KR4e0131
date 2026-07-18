@@ -1967,6 +1967,7 @@ markers:
   - {type: variant, offset: 6618, length: 1, content: 鴈, WYG: 雁}
   - {type: variant, offset: 6619, length: 1, content: 騖, WYG: 鶩}
   - {type: punctuation, offset: 6620, content: (, id: KR4e0131_krp_034-bkkpn1}
+  - {type: voice, offset: 6620, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 6621, content: /, id: KR4e0131_krp_034-bkkpn2}
   - {type: punctuation, offset: 6622, content: ), id: KR4e0131_krp_034-bkkpn3}
   - {type: substitution, offset: 6624, original: 戯, replacement: 戲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16426}}
@@ -2048,4 +2049,4 @@ markers:
   - {type: page-break, offset: 6829, content: '', id: KR4e0131_WYG_034-22b, image: WYG1255/WYG1255-0288b.png}
   - {type: page-break, offset: 6829, content: '', id: KR4e0131_WYG_035-1a, image: WYG1255/WYG1255-0288c.png}
   back: []
-hash: sha256:75eb7bd3d8dc3cdc876274ad3fa771657e5bddf84ceb163639ec3af3f11c0878
+hash: sha256:78f8eedf02011bdab6db8521997cf3b075bb9e4ca142dd6d6c779ad867f7596d

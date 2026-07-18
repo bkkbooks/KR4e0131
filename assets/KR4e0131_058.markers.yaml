@@ -2636,6 +2636,7 @@ markers:
   - {type: variant, offset: 8552, length: 1, content: 乆, WYG: 久}
   - {type: substitution, offset: 8552, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19497}}
   - {type: punctuation, offset: 8555, content: (, id: KR4e0131_krp_058-bkkpn1}
+  - {type: voice, offset: 8555, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 8556, content: /, id: KR4e0131_krp_058-bkkpn2}
   - {type: variant, offset: 8556, length: 1, content: 鍂, WYG: 銓}
   - {type: punctuation, offset: 8557, content: ), id: KR4e0131_krp_058-bkkpn3}
@@ -2936,4 +2937,4 @@ markers:
   - {type: variant, offset: 9481, length: 0, content: '', WYG: 欽定四庫全書家藏集巻}
   - {type: page-break, offset: 9481, content: '', id: KR4e0131_WYG_059-1a, image: WYG1255/WYG1255-0550c.png}
   back: []
-hash: sha256:e9fcdf982bf5a037b07bc4b1e35f47492743728c672fcb22e4e7df13c1e37421
+hash: sha256:ee31c8100cafabdebf0266a652fe690cdc1ee5299c1c4ffe5c958e6a1a668ec8

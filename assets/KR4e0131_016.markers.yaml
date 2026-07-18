@@ -19,6 +19,7 @@ markers:
   - {type: line-break, offset: 5, content: '', id: KR4e0131_SBCK_016-1a03}
   - {type: indent, offset: 5, content: 　　　, id: KR4e0131_krp_016-bkkind2}
   - {type: punctuation, offset: 10, content: (, id: KR4e0131_krp_016-bkkpn1}
+  - {type: voice, offset: 10, length: 20, name: note, id: n1}
   - {type: variant, offset: 14, length: 1, content: 爲, WYG: 為}
   - {type: substitution, offset: 14, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: variant, offset: 19, length: 1, content: 眞, WYG: 真}
@@ -689,6 +690,7 @@ markers:
   - {type: variant, offset: 1707, length: 1, content: 派, SBCK: 􅂀}
   - {type: variant, offset: 1715, length: 1, content: 靑, WYG: 青}
   - {type: punctuation, offset: 1718, content: (, id: KR4e0131_krp_016-bkkpn4}
+  - {type: voice, offset: 1718, length: 5, name: note, id: n2}
   - {type: variant, offset: 1720, length: 1, content: 雙, SBCK: 􅀟}
   - {type: punctuation, offset: 1723, content: ), id: KR4e0131_krp_016-bkkpn5}
   - {type: 'kr:newline', offset: 1723, content: '
@@ -1115,4 +1117,4 @@ markers:
   - {type: variant, offset: 2892, length: 0, content: '', WYG: 欽定四庫全書家藏集巻十七明吳寛撰}
   - {type: page-break, offset: 2892, content: '', id: KR4e0131_WYG_017-1a, image: WYG1255/WYG1255-0119a.png}
   back: []
-hash: sha256:2d96abbb3910eccdb3147b926d73834aff7d1ad33fd5dafc96e9054e6978e297
+hash: sha256:c91cd829fa8517587a26329224ec5af07ec6d6eb30ba4572d3720f994924a5d3

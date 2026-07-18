@@ -424,6 +424,7 @@ markers:
   - {type: substitution, offset: 1002, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: variant, offset: 1005, length: 1, content: 淸, WYG: 清}
   - {type: punctuation, offset: 1010, content: (, id: KR4e0131_krp_027-bkkpn1}
+  - {type: voice, offset: 1010, length: 10, name: note, id: n1}
   - {type: variant, offset: 1015, length: 1, content: 歲, WYG: 嵗}
   - {type: punctuation, offset: 1020, content: ), id: KR4e0131_krp_027-bkkpn2}
   - {type: 'kr:newline', offset: 1020, content: '
@@ -542,6 +543,7 @@ markers:
       ', id: KR4e0131_krp_027-bkkkrnewl87}
   - {type: line-break, offset: 1298, content: '', id: KR4e0131_SBCK_027-4a10}
   - {type: punctuation, offset: 1302, content: (, id: KR4e0131_krp_027-bkkpn3}
+  - {type: voice, offset: 1302, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 1305, content: /, id: KR4e0131_krp_027-bkkpn4}
   - {type: punctuation, offset: 1308, content: ), id: KR4e0131_krp_027-bkkpn5}
   - {type: variant, offset: 1309, length: 1, content: 邊, WYG: 邉}
@@ -1043,6 +1045,7 @@ markers:
   - {type: variant, offset: 2528, length: 1, content: 爲, WYG: 為}
   - {type: substitution, offset: 2528, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 2533, content: (, id: KR4e0131_krp_027-bkkpn6}
+  - {type: voice, offset: 2533, length: 5, name: note, id: n3}
   - {type: punctuation, offset: 2536, content: /, id: KR4e0131_krp_027-bkkpn7}
   - {type: punctuation, offset: 2538, content: ), id: KR4e0131_krp_027-bkkpn8}
   - {type: 'kr:newline', offset: 2541, content: '
@@ -1494,6 +1497,7 @@ markers:
   - {type: indent, offset: 3634, content: 　　　, id: KR4e0131_krp_027-bkkind54}
   - {type: punctuation, offset: 3645, content: (, id: KR4e0131_krp_027-bkkpn9}
   - {type: variant, offset: 3645, length: 2, content: 有引, WYG: ''}
+  - {type: voice, offset: 3645, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 3647, content: ), id: KR4e0131_krp_027-bkkpn10}
   - {type: 'kr:newline', offset: 3647, content: '
 
@@ -1604,6 +1608,7 @@ markers:
   - {type: substitution, offset: 3859, original: 硏, replacement: 研, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20116}}
   - {type: punctuation, offset: 3861, content: (, id: KR4e0131_krp_027-bkkpn11}
   - {type: variant, offset: 3861, length: 4, content: 一名木筆, WYG: ''}
+  - {type: voice, offset: 3861, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 3865, content: ), id: KR4e0131_krp_027-bkkpn12}
   - {type: 'kr:newline', offset: 3865, content: '
 
@@ -1626,6 +1631,7 @@ markers:
       ', id: KR4e0131_krp_027-bkkkrnewl255}
   - {type: line-break, offset: 3891, content: '', id: KR4e0131_SBCK_027-10b09}
   - {type: punctuation, offset: 3892, content: (, id: KR4e0131_krp_027-bkkpn13}
+  - {type: voice, offset: 3892, length: 6, name: note, id: n6}
   - {type: variant, offset: 3894, length: 1, content: 爲, WYG: 為}
   - {type: substitution, offset: 3894, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 3895, content: /, id: KR4e0131_krp_027-bkkpn14}
@@ -1995,4 +2001,4 @@ markers:
   - {type: variant, offset: 4790, length: 0, content: '', WYG: 欽定四庫全書家藏集巻}
   - {type: page-break, offset: 4790, content: '', id: KR4e0131_WYG_028-1a, image: WYG1255/WYG1255-0210a.png}
   back: []
-hash: sha256:f28b175de87e5becbd43c10e6cb74520cb2e292d876e63231fc0eb5f60fe3438
+hash: sha256:1ef3d1e7cfac5141fe4c13e33ac0490aa01800c75f253212bed3767014d98a46
